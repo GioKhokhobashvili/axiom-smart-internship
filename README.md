@@ -8,7 +8,7 @@
 
 Axiom AI Studio ჩემი ინიციატივით ავაწყე Axiom Smart × BTU-ის სტაჟირებაზე განაცხადისთვის. მაინტერესებდა, როგორ შეძლებდა ბიზნესის მფლობელი რობოტისთვის საკუთარი პროდუქტების, ფასებისა და წესების გაცნობას და შემდეგ ამ ინფორმაციის განახლებას პროგრამისტის დახმარების გარეშე.
 
-პლატფორმაზე მფლობელი ქმნის ასისტენტს, ირჩევს მის როლსა და საუბრის სტილს, ამატებს ბიზნესის დოკუმენტებს და ვირტუალურ რობოტთან ამოწმებს პასუხებს. საჯარო დემოსთვის სასტუმრო ავირჩიე, რადგან ამ მაგალითზე ორივე მხარე კარგად ჩანს: სტუმარი კითხულობს, როდის მთავრდება საუზმე, მენეჯერი კი საუზმის საათებს ერთ დოკუმენტში ცვლის. იმავე პრინციპით, რესტორანს შეუძლია გამოიყენოს მენიუ, მაღაზიას კი პროდუქტების კატალოგი.
+პლატფორმაზე მფლობელი ქმნის ასისტენტს, ირჩევს მის როლსა და საუბრის სტილს, ამატებს ბიზნესის დოკუმენტებს და ვირტუალურ რობოტთან ამოწმებს პასუხებს, შემდეგ კი QR კოდით უზიარებს მომხმარებლებს. საჯარო დემოსთვის სასტუმრო ავირჩიე, რადგან ამ მაგალითზე ორივე მხარე კარგად ჩანს: სტუმარი კითხულობს, როდის მთავრდება საუზმე, მენეჯერი კი საუზმის საათებს ერთ დოკუმენტში ცვლის. იმავე პრინციპით, რესტორანს შეუძლია გამოიყენოს მენიუ, მაღაზიას კი პროდუქტების კატალოგი.
 
 > ეს დამოუკიდებელი პროტოტიპია. Axiom Smart-ის ოფიციალურ პროდუქტს არ წარმოადგენს.
 
@@ -30,6 +30,7 @@ Axiom AI Studio ჩემი ინიციატივით ავაწყ�
 ## როგორ მუშაობს
 
 - **ცოდნის წყაროები.** ასისტენტს შეგიძლია დაუმატო PDF, TXT ან CSV ფაილი, საჯარო ვებგვერდი ან ხელით შეყვანილი ტექსტი. კითხვის მიღებისას სისტემა ასისტენტის წყაროებში შესაბამის მონაკვეთებს ეძებს და მოდელს პასუხის შესადგენად აწვდის. ციტირებული ამონარიდი პასუხთან ერთად ინახება.
+- **გაზიარება QR კოდით.** მენეჯერს შეუძლია თავისი AI ასისტენტი QR კოდით გაუზიაროს მომხმარებლებს. მომხმარებელი კოდს ტელეფონით დაასკანერებს და ასისტენტს პირდაპირ გახსნის.
 - **დოკუმენტის განახლება.** სანამ ახალი ვერსია მუშავდება, ძველი ვერსია ისევ იძებნება. ახალი ვერსია მხოლოდ სრული დამუშავების შემდეგ აქტიურდება. თუ განახლება ვერ დასრულდა, ასისტენტი წინა ვერსიას იყენებს, მენეჯერს კი განახლების ხელახლა ცდა შეუძლია.
 - **ტექსტი და ხმა.** ვირტუალურ რობოტს შეგიძლია ქართულად, ინგლისურად ან რუსულად გაესაუბრო. მიკროფონით ჩაწერილი კითხვა ჯერ ტექსტად გამოჩნდება, რათა გაგზავნამდე გადაამოწმო. მეტყველების ამოსაცნობად და პასუხის გასახმოვანებლად გამოიყენება ElevenLabs.
 - **საუბრები და ანალიტიკა.** სამუშაო სივრცეში შეგიძლია დაუბრუნდე წინა პასუხებს, ნახო ხშირად დასმული კითხვები, პასუხის საშუალო დრო და ტოკენების მოხმარება. ნაჩვენები თანხა ტოკენების მიხედვით გამოთვლილი მიახლოებითი ღირებულებაა.
@@ -85,7 +86,7 @@ bun run build
 
 I built this on my own initiative for my Axiom Smart × BTU internship application. I wanted to find out how a business owner could teach a robot their own products, prices and rules, and later update that information, without a programmer's help.
 
-On the platform, an owner creates an assistant, picks its role and conversation style, adds business documents, and checks the answers with the virtual robot. For the public demo I chose a hotel, because it shows both sides clearly: a guest asks when breakfast ends, while a manager changes the breakfast hours in a single document. By the same principle, a restaurant can use its menu and a shop its product catalog.
+On the platform, an owner creates an assistant, picks its role and conversation style, adds business documents, and checks the answers with the virtual robot, then shares the assistant with customers via QR code. For the public demo I chose a hotel, because it shows both sides clearly: a guest asks when breakfast ends, while a manager changes the breakfast hours in a single document. By the same principle, a restaurant can use its menu and a shop its product catalog.
 
 > This is an independent prototype. It is not an official Axiom Smart product.
 
@@ -107,6 +108,7 @@ This change is saved in your own workspace. In the public demo, Nino uses a sepa
 ### How it works
 
 - **Knowledge sources.** Add a PDF, TXT or CSV file, a public web page, or text you type in. When a question arrives, the system searches the assistant's sources for matching passages and passes them to the model to compose the answer. The cited passage is stored together with the answer.
+- **Sharing via QR code.** A manager can share their AI assistant with customers through a QR code. A customer scans the code with their phone and opens the assistant directly.
 - **Safe updates.** While a new version is being processed, the old version keeps being searched. The new version becomes active only after it is fully processed. If an update fails, the assistant keeps using the previous version and the manager can retry.
 - **Text and voice.** Talk to the virtual robot in Georgian, English or Russian. A question recorded with the microphone first appears as text, so you can review it before sending. ElevenLabs is used for speech recognition and for speaking the answers.
 - **Conversations and analytics.** In the workspace you can revisit earlier answers and see frequent questions, average response time and token usage. The cost shown is an approximation calculated from tokens.
@@ -163,7 +165,7 @@ Locally, authentication and data storage require a configured database and authe
 
 Я создал(а) Axiom AI Studio по собственной инициативе для заявки на стажировку Axiom Smart × BTU. Мне было интересно, сможет ли владелец бизнеса без помощи программиста рассказать роботу о своих продуктах, ценах и правилах, а затем обновлять эту информацию.
 
-На платформе владелец создаёт ассистента, выбирает его роль и стиль общения, добавляет документы бизнеса и проверяет ответы в разговоре с виртуальным роботом. Для публичной демонстрации я выбрал(а) отель, потому что на этом примере хорошо видны обе стороны: гость спрашивает, когда заканчивается завтрак, а менеджер меняет время завтрака в одном документе. По тому же принципу ресторан может использовать меню, а магазин — каталог товаров.
+На платформе владелец создаёт ассистента, выбирает его роль и стиль общения, добавляет документы бизнеса и проверяет ответы в разговоре с виртуальным роботом, а затем делится ассистентом с клиентами через QR-код. Для публичной демонстрации я выбрал(а) отель, потому что на этом примере хорошо видны обе стороны: гость спрашивает, когда заканчивается завтрак, а менеджер меняет время завтрака в одном документе. По тому же принципу ресторан может использовать меню, а магазин — каталог товаров.
 
 > Это независимый прототип. Он не является официальным продуктом Axiom Smart.
 
@@ -185,6 +187,7 @@ Locally, authentication and data storage require a configured database and authe
 ### Как это работает
 
 - **Источники знаний.** Ассистенту можно добавить файл PDF, TXT или CSV, публичную веб-страницу или текст, введённый вручную. При получении вопроса система ищет подходящие фрагменты в источниках ассистента и передаёт их модели для составления ответа. Процитированный фрагмент сохраняется вместе с ответом.
+- **Передача по QR-коду.** Менеджер может поделиться своим ИИ-ассистентом с клиентами через QR-код. Клиент сканирует код телефоном и сразу открывает ассистента.
 - **Безопасное обновление.** Пока новая версия обрабатывается, продолжает использоваться старая. Новая версия становится активной только после полной обработки. Если обновление не удалось, ассистент продолжает работать на предыдущей версии, а менеджер может повторить попытку.
 - **Текст и голос.** С виртуальным роботом можно общаться на грузинском, английском или русском языке. Вопрос, записанный с микрофона, сначала появляется в виде текста, чтобы вы могли проверить его перед отправкой. Для распознавания речи и озвучивания ответов используется ElevenLabs.
 - **Разговоры и аналитика.** В рабочем пространстве можно вернуться к прежним ответам, посмотреть частые вопросы, среднее время ответа и расход токенов. Показанная сумма — приблизительная стоимость, рассчитанная по токенам.
