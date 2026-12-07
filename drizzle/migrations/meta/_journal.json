@@ -1,0 +1,62 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796645193864,
+      "tag": "0000_create_axiom_ai_studio",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796646512496,
+      "tag": "0001_fix_workspace_owner_onboarding",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796646685658,
+      "tag": "0002_harden_axiom_security_and_indexes",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796647237895,
+      "tag": "0003_fix_vector_operator_search_path",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796651907180,
+      "tag": "0004_versioned_knowledge_ingestion",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796672661046,
+      "tag": "0005_assistant_customer_share_links",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796674032862,
+      "tag": "0006_allow_russian_language",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796676804108,
+      "tag": "0007_guest_visible_knowledge_sources",
+      "breakpoints": true
+    }
+  ]
+}
